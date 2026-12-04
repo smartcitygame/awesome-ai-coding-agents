@@ -39,6 +39,7 @@ An *AI coding agent* is more than autocomplete: it plans a task, edits files acr
 
 Agents that run in your terminal, edit files in place, and execute commands in your working directory.
 
+- [**ATX Arxion**](https://atxinstitute.com/products/atx-arxion) - Self-hosted, governed AI coding agent platform with drag and drop workflows that executes built-in or external agents (Claude Code, Codex, Copilot CLI, Gemini CLI, Junie) in isolated Git worktrees with code-enforced guardrails, automated scanner/test rollback, human approval gates, and tamper-evident audit logs. Designed for regulated industries with focus on security, CVE patching and full automated development lifecycle.
 - [**Claude Code**](https://github.com/anthropics/claude-code) - Anthropic's agentic CLI (also in VS Code/JetBrains and the web). Plans multi-step tasks, edits across a repo, runs tools, and supports hooks, subagents, MCP servers and skills. `$` `freemium` `local`
 - [**OpenAI Codex CLI**](https://github.com/openai/codex) - OpenAI's open-source coding agent for the terminal, with default-on sandboxing (Seatbelt on macOS, Landlock + seccomp on Linux). Pairs with the Codex cloud agent. `OSS` `$` `local`
 - [**Gemini CLI**](https://github.com/google-gemini/gemini-cli) - Google's open-source terminal agent backed by Gemini, with a large context window, MCP support, and Seatbelt/Docker/Podman sandbox modes. `OSS` `freemium` `local`
